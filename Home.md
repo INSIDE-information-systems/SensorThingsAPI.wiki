@@ -59,3 +59,6 @@ http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest?
 ### Testing on 'name' content / recherche sur une chaîne de caractères
 - DataStreams ending with'PZ/2' 
 http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Datastreams?$filter=endswith(name,%27PZ/2%27)  
+
+### DataArray response / réponse en mode DataArray
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Observations?%24filter=resultTime%20lt%202016-01-14T00:00:00Z&$resultFormat=dataArray
