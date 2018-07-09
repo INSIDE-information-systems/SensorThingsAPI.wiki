@@ -44,3 +44,18 @@ http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Things(1219)/Datast
 
 - XPath style
 http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Things(1219)/Datastreams?$expand=Observations/FeatureOfInterest
+
+### date filter
+- '<2016-01-14T00:00:00Z'
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Observations?$filter=resultTime%20lt%202016-01-14T00:00:00Z   
+- '>2016-01-14T00:00:00Z'  
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Observations?$filter=resultTime%20gt%202016-01-14T00:00:00Z   
+- /!\ add/ajouter T00:00:00Z (DateTime) 
+
+### Spatial Filtering / Recherche spatiale 
+- POLYGON ((3 49, 4 49, 4 50, 4 50, 3 49))' 
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest?$filter=st_within(feature,%20geography%27POLYGON%20((3%2049,%204%2049,%204%2050,%204%2050,%203%2049))%27)   
+
+### Testing on 'name' content / recherche sur une chaîne de caractères
+- DataStreams ending with'PZ/2' 
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Datastreams?$filter=endswith(name,%27PZ/2%27)  
