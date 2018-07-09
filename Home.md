@@ -8,6 +8,8 @@ Ex : ‘Table 9-1 Built-in Filter Operators’ for result operators / pour les c
 EX : ‘Table 9-2 Built-in Query Functions’ for spatial operators, date, string / pour les opérateurs spatiaux, date, string…
 
 
+
+
 ## Query samples / exemples de requêtes
 on / sur http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/
 
