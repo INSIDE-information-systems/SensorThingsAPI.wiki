@@ -2,7 +2,7 @@ This wiki summarizes how to use the SensorThings API instances deployed / le wik
 
 ## specification OGC part 1 : 
 - http://www.opengeospatial.org/standards/sensorthings
-- ‘Figure 1 Sensing Profile Core Entities’ gives you the model / vous donne le modèle
+- ‘Figure 2 Sensing Profile Core Entities’ gives you the model / vous donne le modèle
 - chapters 9.3 et 9.4 provide most of the operator for interaction / vous donnent la majorité des opérateurs pour l’interrogation
 Ex : ‘Table 9-1 Built-in Filter Operators’ for result operators / pour les comparateurs sur les résultats
 EX : ‘Table 9-2 Built-in Query Functions’ for spatial operators, date, string / pour les opérateurs spatiaux, date, string…
