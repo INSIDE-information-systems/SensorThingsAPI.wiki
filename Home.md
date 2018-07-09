@@ -25,4 +25,22 @@ http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest(
   
 http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest(1255)/Observations?$skip=500&$orderby=phenomenonTime+desc
 
-###
+### testing on result value / recherche sur la valeur du résultat
+- '< 54' 
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest(1255)/Observations?$filter=result%20lt%2054
+
+- '> 54' 
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest(1255)/Observations?$filter=result%20lt%2054 
+
+### defining the amount of information returned in the response / définir la quantité d’information dans la réponse 
+- just / juste phenomenonTime,result
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest(1255)/Obervations?$filter=result%20lt%2054&$select=phenomenonTime,result   
+- add more information on one associated object / Ajouter plus d’information sur un des objets associés 
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest(1255)/Observations?$orderby=resultTime&$expand=FeatureOfInterest   
+
+http://sensorthings.brgm-rec.fr/SensorThingsFlood/v1.0/Locations?$filter=indexof(name,%27Zorn%27)%20ge%201
+
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Things(1219)/Datastreams?$expand=Observations,ObservedProperty
+
+- XPath style
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Things(1219)/Datastreams?$expand=Observations/FeatureOfInterest
