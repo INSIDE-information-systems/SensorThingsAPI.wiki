@@ -36,7 +36,7 @@ http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest(
 
 ### defining the amount of information returned in the response / définir la quantité d’information dans la réponse 
 - just / juste phenomenonTime,result
-http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest(1255)/Obervations?$filter=result%20lt%2054&$select=phenomenonTime,result   
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest(1255)/Observations?$filter=result%20lt%2054&$select=phenomenonTime,result   
 - add more information on one associated object / Ajouter plus d’information sur un des objets associés 
 http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest(1255)/Observations?$orderby=resultTime&$expand=FeatureOfInterest   
 
