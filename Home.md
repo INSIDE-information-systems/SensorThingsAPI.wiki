@@ -62,5 +62,9 @@ http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/FeaturesOfInterest?
 - DataStreams ending with'PZ/2' 
 http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Datastreams?$filter=endswith(name,%27PZ/2%27)  
 
+### Testing on 'properties' (JSON_Object)
+also valid for observation parameters
+http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Sensors?$filter=properties/responsibleParty/organisationName%20eq%20%27Ifremer%20(Antoine%20Huguet)%27
+
 ### DataArray response / réponse en mode DataArray
 http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Observations?%24filter=resultTime%20lt%202016-01-14T00:00:00Z&$resultFormat=dataArray
