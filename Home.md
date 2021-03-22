@@ -77,6 +77,9 @@ $select=id,name,description,properties&$expand=Locations&$top=1000&$filter=Datas
 ##### 2 weeks
 https://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Things? $select=id,name,description,properties&$expand=Locations&$top=1000&$filter=Datastreams/ObservedProperties/id eq 1 and not Datastreams/phenomenonTime lt now() sub duration'P2W'
 
+##### 8 days
+https://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Things? $select=id,name,description,properties&$expand=Locations&$top=1000&$filter=Datastreams/ObservedProperties/id eq 1 and not Datastreams/phenomenonTime lt now() sub duration'P8D'
+
 #### Testing on 'properties' (JSON_Object)
 also valid for observation parameters
 http://sensorthings.brgm-rec.fr/SensorThingsGroundWater/v1.0/Sensors?$filter=properties/responsibleParty/organisationName%20eq%20%27Ifremer%20(Antoine%20Huguet)%27
