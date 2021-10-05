@@ -10,7 +10,8 @@ EX : ‘Table 9-2 Built-in Query Functions’ for spatial operators, date, strin
 ![Figure 2 : Sensing Profile Core Entities V1.0](https://github.com/INSIDE-information-systems/SensorThingsAPI/blob/master/Figure2_SensingEntities.png)
 
 
-[[images/SensingEntities_V_1.1.png|Figure 2 : Sensing Profile Core Entities V1.1]]
+![Figure 2 : Sensing Profile Core Entities V1.1](https://github.com/INSIDE-information-systems/SensorThingsAPI/wiki/images/SensingEntities_V_1.1.png)
+
 
 ## deployment
 good how-to : https://datacoveeu.github.io/API4INSPIRE/sensorthingsapi/2_Deploy.html
